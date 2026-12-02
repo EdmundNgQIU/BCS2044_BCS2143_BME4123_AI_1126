@@ -6,15 +6,8 @@ The agent perceives only its current location and the status of that square.
 
 
 def reflex_vacuum_agent(location: str, status: str) -> str:
-    """Return the action for the current percept.
-
-    Args:
-        location: "A" or "B", the square the agent is in.
-        status: "Clean" or "Dirty", the state of that square.
-
-    Returns:
-        One of "Suck", "Left" or "Right".
-    """
+    if (location == A):
+        
     # TODO: complete this function using condition-action rules.
     raise NotImplementedError("Complete reflex_vacuum_agent")
 

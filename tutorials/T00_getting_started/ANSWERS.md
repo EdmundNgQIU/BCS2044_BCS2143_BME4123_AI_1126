@@ -1,13 +1,20 @@
 # T00 · Answers
 
-**Name:**
-**Student ID:**
-**Course code:**
+**Name: Edmund Ng Wen Xuan
+**Student ID: QIU-202507-008558**
+**Course code: AI**
 
 ## Question 1 · Environment check
 
 ```text
-(paste the full output of python src\environment_check.py here)
+  numpy       2.5.5
+  pandas      3.1.2
+  matplotlib  3.11.2
+  seaborn     0.13.2
+  sklearn     1.9.1
+  dotenv      installed
+
+AI laboratory environment is ready.
 ```
 
 ## Question 2 · Check results
